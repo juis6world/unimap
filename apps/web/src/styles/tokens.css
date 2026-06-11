@@ -1,0 +1,178 @@
+/*
+ * Material Design 3 design tokens for unimap.
+ * Values are RGB triplets (no commas) so Tailwind can apply alpha via /<alpha-value>.
+ * Source palette derived from the methodology guide; tuned for university navigator brand.
+ */
+
+:root {
+  /* Primary */
+  --md-sys-color-primary: 39 89 167;
+  --md-sys-color-on-primary: 255 255 255;
+  --md-sys-color-primary-container: 217 226 255;
+  --md-sys-color-on-primary-container: 0 27 60;
+
+  /* Secondary */
+  --md-sys-color-secondary: 86 95 113;
+  --md-sys-color-on-secondary: 255 255 255;
+  --md-sys-color-secondary-container: 218 226 249;
+  --md-sys-color-on-secondary-container: 19 28 43;
+
+  /* Tertiary */
+  --md-sys-color-tertiary: 113 84 117;
+  --md-sys-color-on-tertiary: 255 255 255;
+  --md-sys-color-tertiary-container: 252 215 254;
+  --md-sys-color-on-tertiary-container: 41 18 47;
+
+  /* Error */
+  --md-sys-color-error: 186 26 26;
+  --md-sys-color-on-error: 255 255 255;
+  --md-sys-color-error-container: 255 218 214;
+  --md-sys-color-on-error-container: 65 0 2;
+
+  /* Surfaces */
+  --md-sys-color-background: 253 251 255;
+  --md-sys-color-on-background: 27 27 31;
+  --md-sys-color-surface: 253 251 255;
+  --md-sys-color-on-surface: 27 27 31;
+  --md-sys-color-surface-variant: 224 226 236;
+  --md-sys-color-on-surface-variant: 68 71 78;
+  --md-sys-color-surface-container-low: 246 243 251;
+  --md-sys-color-surface-container: 240 237 245;
+  --md-sys-color-surface-container-high: 234 232 240;
+  --md-sys-color-surface-container-highest: 229 226 234;
+
+  /* Outline */
+  --md-sys-color-outline: 116 119 127;
+  --md-sys-color-outline-variant: 196 198 207;
+
+  /* Inverse */
+  --md-sys-color-inverse-surface: 48 48 51;
+  --md-sys-color-inverse-on-surface: 242 240 244;
+  --md-sys-color-inverse-primary: 178 198 255;
+
+  /* Misc */
+  --md-sys-color-shadow: 0 0 0;
+  --md-sys-color-scrim: 0 0 0;
+
+  /* Elevation shadows (Material 3) */
+  --md-elevation-1: 0 1px 2px 0 rgb(var(--md-sys-color-shadow) / 0.3),
+    0 1px 3px 1px rgb(var(--md-sys-color-shadow) / 0.15);
+  --md-elevation-2: 0 1px 2px 0 rgb(var(--md-sys-color-shadow) / 0.3),
+    0 2px 6px 2px rgb(var(--md-sys-color-shadow) / 0.15);
+  --md-elevation-3: 0 1px 3px 0 rgb(var(--md-sys-color-shadow) / 0.3),
+    0 4px 8px 3px rgb(var(--md-sys-color-shadow) / 0.15);
+  --md-elevation-4: 0 2px 3px 0 rgb(var(--md-sys-color-shadow) / 0.3),
+    0 6px 10px 4px rgb(var(--md-sys-color-shadow) / 0.15);
+
+  /* Easings */
+  --md-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --md-easing-emphasized: cubic-bezier(0.3, 0, 0, 1);
+
+  /* Map palette (light). RGB triplets. */
+  --map-wall: 120 124 133;
+  --map-room-fill: 224 226 236;
+  --map-room-hover: 205 209 221;
+  --map-room-outline: 160 164 174;
+  --map-route: 220 38 38;
+  --map-route-start: 39 89 167;
+  --map-route-end: 186 26 26;
+}
+
+:root.dark {
+  --md-sys-color-primary: 178 198 255;
+  --md-sys-color-on-primary: 0 46 105;
+  --md-sys-color-primary-container: 11 68 149;
+  --md-sys-color-on-primary-container: 217 226 255;
+
+  --md-sys-color-secondary: 190 198 220;
+  --md-sys-color-on-secondary: 40 49 65;
+  --md-sys-color-secondary-container: 62 71 88;
+  --md-sys-color-on-secondary-container: 218 226 249;
+
+  --md-sys-color-tertiary: 222 187 224;
+  --md-sys-color-on-tertiary: 64 39 69;
+  --md-sys-color-tertiary-container: 88 61 92;
+  --md-sys-color-on-tertiary-container: 252 215 254;
+
+  --md-sys-color-error: 255 180 171;
+  --md-sys-color-on-error: 105 0 5;
+  --md-sys-color-error-container: 147 0 10;
+  --md-sys-color-on-error-container: 255 218 214;
+
+  --md-sys-color-background: 17 17 20;
+  --md-sys-color-on-background: 228 226 230;
+  --md-sys-color-surface: 17 17 20;
+  --md-sys-color-on-surface: 228 226 230;
+  --md-sys-color-surface-variant: 68 71 78;
+  --md-sys-color-on-surface-variant: 196 198 207;
+  --md-sys-color-surface-container-low: 24 24 28;
+  --md-sys-color-surface-container: 28 28 32;
+  --md-sys-color-surface-container-high: 38 38 42;
+  --md-sys-color-surface-container-highest: 49 49 53;
+
+  --md-sys-color-outline: 142 145 153;
+  --md-sys-color-outline-variant: 68 71 78;
+
+  --md-sys-color-inverse-surface: 228 226 230;
+  --md-sys-color-inverse-on-surface: 48 48 51;
+  --md-sys-color-inverse-primary: 39 89 167;
+
+  /* Map palette (dark) — light-grey walls, dark rooms, teal route. */
+  --map-wall: 156 163 175;
+  --map-room-fill: 39 41 48;
+  --map-room-hover: 55 58 66;
+  --map-room-outline: 75 80 90;
+  --map-route: 248 113 113;
+  --map-route-start: 130 170 255;
+  --map-route-end: 255 120 110;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    --md-sys-color-primary: 178 198 255;
+    --md-sys-color-on-primary: 0 46 105;
+    --md-sys-color-primary-container: 11 68 149;
+    --md-sys-color-on-primary-container: 217 226 255;
+
+    --md-sys-color-secondary: 190 198 220;
+    --md-sys-color-on-secondary: 40 49 65;
+    --md-sys-color-secondary-container: 62 71 88;
+    --md-sys-color-on-secondary-container: 218 226 249;
+
+    --md-sys-color-tertiary: 222 187 224;
+    --md-sys-color-on-tertiary: 64 39 69;
+    --md-sys-color-tertiary-container: 88 61 92;
+    --md-sys-color-on-tertiary-container: 252 215 254;
+
+    --md-sys-color-error: 255 180 171;
+    --md-sys-color-on-error: 105 0 5;
+    --md-sys-color-error-container: 147 0 10;
+    --md-sys-color-on-error-container: 255 218 214;
+
+    --md-sys-color-background: 17 17 20;
+    --md-sys-color-on-background: 228 226 230;
+    --md-sys-color-surface: 17 17 20;
+    --md-sys-color-on-surface: 228 226 230;
+    --md-sys-color-surface-variant: 68 71 78;
+    --md-sys-color-on-surface-variant: 196 198 207;
+    --md-sys-color-surface-container-low: 24 24 28;
+    --md-sys-color-surface-container: 28 28 32;
+    --md-sys-color-surface-container-high: 38 38 42;
+    --md-sys-color-surface-container-highest: 49 49 53;
+
+    --md-sys-color-outline: 142 145 153;
+    --md-sys-color-outline-variant: 68 71 78;
+
+    --md-sys-color-inverse-surface: 228 226 230;
+    --md-sys-color-inverse-on-surface: 48 48 51;
+    --md-sys-color-inverse-primary: 39 89 167;
+
+    --map-wall: 156 163 175;
+    --map-room-fill: 39 41 48;
+    --map-room-hover: 55 58 66;
+    --map-room-outline: 75 80 90;
+    --map-route: 248 113 113;
+    --map-route-start: 130 170 255;
+    --map-route-end: 255 120 110;
+  }
+}

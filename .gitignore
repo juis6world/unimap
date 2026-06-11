@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build artifacts
+dist/
+build/
+out/
+coverage/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+
+# IDE caches and AI/agent dirs (опційно)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.cursor/cache/
+
+# Test artifacts
+.jest-cache/
+.nyc_output/
+
+# GraphQL auto-generated schema (Code-First)
+apps/api/src/schema.gql

@@ -1,0 +1,225 @@
+{
+  "common": {
+    "appName": "Unimap",
+    "loading": "Loading…",
+    "retry": "Retry",
+    "close": "Close",
+    "cancel": "Cancel",
+    "save": "Save",
+    "comingSoon": "Coming soon",
+    "error": {
+      "generic": "Something went wrong. Please try again.",
+      "network": "There was a problem connecting to the server."
+    }
+  },
+  "map": {
+    "search": {
+      "placeholder": "Search University Map (Floor {floor})…",
+      "placeholderNoFloor": "Search University Map…",
+      "clear": "Clear",
+      "searching": "Searching…",
+      "noResults": "No results found",
+      "floorShort": "Floor {floor}",
+      "searchAction": "Search",
+      "failed": "Search failed. Please try again"
+    },
+    "categories": {
+      "title": "Categories",
+      "all": "All",
+      "labels": {
+        "workshop": "Workshops",
+        "classroom": "Classrooms",
+        "cafe": "Cafés",
+        "foodService": "Food",
+        "library": "Libraries",
+        "wc": "Restrooms",
+        "study": "Study Spaces",
+        "auditorium": "Auditorium",
+        "lab": "Labs",
+        "office": "Offices",
+        "workspace": "Workspaces",
+        "recreation": "Recreation",
+        "utility": "Utilities",
+        "stairs": "Stairs",
+        "elevator": "Elevator",
+        "entrance": "Entrance",
+        "other": "Other"
+      }
+    },
+    "sideRail": {
+      "saved": "Saved",
+      "history": "History",
+      "navigation": "Navigation",
+      "events": "Events"
+    },
+    "tools": {
+      "saved": "Saved",
+      "history": "History",
+      "navigation": "Navigation",
+      "events": "Events",
+      "from": "From",
+      "to": "To",
+      "fromPlaceholder": "Starting room",
+      "toPlaceholder": "Destination room",
+      "swap": "Swap",
+      "findRoute": "Find route",
+      "clear": "Clear",
+      "distance": "Distance",
+      "hops": "Hops",
+      "floors": "Floors",
+      "floorShort": "Floor {floor}",
+      "saveRoute": "Save route",
+      "routeSaved": "Route saved",
+      "routeAcrossFloors": "Route across {count} floors",
+      "multiFloorHint": "This route spans multiple floors — switch between them with the buttons above.",
+      "signIn": "Sign in",
+      "signInToSeeHistory": "Sign in to see your history",
+      "signInToSeeSaved": "Sign in to see your saved items",
+      "savedRooms": "Rooms",
+      "savedRoutes": "Routes",
+      "savedRoomsEmpty": "No saved rooms",
+      "savedRoutesEmpty": "No saved routes",
+      "remove": "Remove",
+      "historySearches": "Searches",
+      "historyPaths": "Routes",
+      "historyEmpty": "No history yet",
+      "noResults": "No results found",
+      "savedComingSoonTitle": "Saved is coming soon",
+      "savedComingSoonHint": "Your favorite rooms will appear here."
+    },
+    "events": {
+      "title": "Events",
+      "empty": "No events yet",
+      "createEvent": "Create event",
+      "signInToCreate": "Register to create your own events",
+      "signIn": "Sign in",
+      "back": "Back",
+      "showOnMap": "Show on map",
+      "delete": "Delete event",
+      "deleted": "Event deleted",
+      "created": "Event created",
+      "personal": "Mine",
+      "university": "University",
+      "upcomingEvent": "Upcoming event",
+      "untilTime": "until {time}",
+      "status": {
+        "ongoing": "Ongoing",
+        "upcoming": "Upcoming",
+        "past": "Past"
+      },
+      "emptyStatus": {
+        "ongoing": "No ongoing events",
+        "upcoming": "No upcoming events",
+        "past": "No past events"
+      },
+      "fieldTitle": "Title",
+      "fieldTitlePlaceholder": "Event title",
+      "fieldDescription": "Description",
+      "fieldRoom": "Room",
+      "fieldRoomPlaceholder": "Choose a room",
+      "fieldStart": "Start",
+      "fieldEnd": "End (optional)"
+    },
+    "room": {
+      "title": "Room",
+      "loadFailed": "Could not load room information",
+      "floor": "Floor {floor}",
+      "accessible": "Accessible",
+      "keywords": "Keywords",
+      "navigateHere": "Navigate here",
+      "addToSaved": "Save room",
+      "removeFromSaved": "Remove from saved",
+      "roomSaved": "Room saved"
+    },
+    "floor": {
+      "label": "Floor {number}",
+      "switcher": "Floor switcher",
+      "loading": "Loading floor plan…",
+      "noFloors": "No floors available",
+      "loadFailed": "Could not load floor plan"
+    },
+    "zoom": {
+      "in": "Zoom in",
+      "out": "Zoom out",
+      "reset": "Reset map to default view"
+    },
+    "building": {
+      "switch": "Choose building",
+      "loading": "Loading building…",
+      "loadFailed": "Could not load building",
+      "notFound": "Building \"{code}\" not found",
+      "noneAvailable": "No buildings have been uploaded yet",
+      "noneAvailableHint": "An administrator needs to add a building plan. In the meantime, you can explore the interface — search, categories, and settings are available."
+    }
+  },
+  "auth": {
+    "dialog": {
+      "title": "Sign in / Register",
+      "signInTab": "Sign in",
+      "registerTab": "Register"
+    },
+    "signIn": {
+      "title": "Sign in to Unimap",
+      "subtitle": "Enter your email and password to continue.",
+      "submit": "Sign in",
+      "submitting": "Signing in…",
+      "switchToRegister": "No account? Register",
+      "success": "You are signed in"
+    },
+    "register": {
+      "title": "Create an account",
+      "subtitle": "We will send a verification email to confirm your address.",
+      "submit": "Register",
+      "submitting": "Creating…",
+      "switchToSignIn": "Already have an account? Sign in",
+      "success": "We sent a verification email"
+    },
+    "fields": {
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "password": "Password",
+      "passwordPlaceholder": "At least 8 characters",
+      "passwordConfirm": "Confirm password"
+    },
+    "validation": {
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email format",
+      "passwordRequired": "Password is required",
+      "passwordMin": "Password must be at least 8 characters",
+      "passwordMismatch": "Passwords do not match"
+    },
+    "errors": {
+      "invalidCredentials": "Invalid email or password",
+      "emailTaken": "This email is already in use",
+      "emailNotVerified": "Please verify your email to sign in",
+      "rateLimited": "Too many attempts, please try later",
+      "generic": "Could not complete the operation"
+    },
+    "menu": {
+      "guest": "Guest",
+      "user": "User",
+      "admin": "Administrator",
+      "signIn": "Sign in",
+      "register": "Register",
+      "signOut": "Sign out",
+      "myAccount": "My account",
+      "saved": "Saved",
+      "history": "History",
+      "language": "Language",
+      "theme": "Theme",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "themeSystem": "System",
+      "languageUk": "Українська",
+      "languageEn": "English"
+    },
+    "verifiedToast": "Email confirmed. Welcome!"
+  },
+  "errors": {
+    "boundary": {
+      "title": "Something went wrong",
+      "description": "Try refreshing the page. If the problem persists, please contact us.",
+      "retry": "Try again"
+    }
+  }
+}

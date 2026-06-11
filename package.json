@@ -1,0 +1,54 @@
+{
+  "name": "unimap",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Unimap monorepo: interactive university map web application.",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run start:dev --workspace apps/api",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "lint:fix": "npm run lint:fix --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "test:e2e": "npm run test:e2e --workspaces --if-present",
+    "audit:e2e": "node scripts/e2e-audit.mjs",
+    "format": "prettier --write \"**/*.{ts,tsx,js,mjs,cjs,json,md,yml,yaml}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,mjs,cjs,json,md,yml,yaml}\"",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "docker:reset": "docker compose down -v && docker compose up -d",
+    "docker:logs": "docker compose logs -f",
+    "docker:db:up": "docker compose up -d postgres",
+    "docker:db:down": "docker compose stop postgres",
+    "docker:db:logs": "docker compose logs -f postgres",
+    "docker:db:reset": "docker compose rm -sfv postgres && docker volume rm -f unimap_postgres_data && docker compose up -d postgres",
+    "docker:redis:up": "docker compose up -d redis",
+    "docker:redis:down": "docker compose stop redis",
+    "docker:redis:logs": "docker compose logs -f redis",
+    "docker:mail:up": "docker compose up -d mailpit",
+    "docker:mail:down": "docker compose stop mailpit",
+    "docker:mail:logs": "docker compose logs -f mailpit",
+    "docker:minio:up": "docker compose up -d minio",
+    "docker:minio:down": "docker compose stop minio",
+    "docker:minio:logs": "docker compose logs -f minio",
+    "docker:minio:reset": "docker compose rm -sfv minio && docker volume rm -f unimap_minio_data && docker compose up -d minio"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "eslint": "^9.18.0",
+    "eslint-config-prettier": "^10.0.1",
+    "eslint-plugin-prettier": "^5.2.2",
+    "globals": "^15.14.0",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.20.0"
+  }
+}

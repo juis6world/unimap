@@ -1,0 +1,225 @@
+{
+  "common": {
+    "appName": "Unimap",
+    "loading": "Завантаження…",
+    "retry": "Повторити",
+    "close": "Закрити",
+    "cancel": "Скасувати",
+    "save": "Зберегти",
+    "comingSoon": "Скоро з'явиться",
+    "error": {
+      "generic": "Щось пішло не так. Спробуйте ще раз.",
+      "network": "Проблема з підключенням до сервера."
+    }
+  },
+  "map": {
+    "search": {
+      "placeholder": "Пошук на карті (Поверх {floor})…",
+      "placeholderNoFloor": "Пошук на карті…",
+      "clear": "Очистити",
+      "searching": "Пошук…",
+      "noResults": "Нічого не знайдено",
+      "floorShort": "Поверх {floor}",
+      "searchAction": "Шукати",
+      "failed": "Пошук не вдався. Спробуйте ще раз"
+    },
+    "categories": {
+      "title": "Категорії",
+      "all": "Усі",
+      "labels": {
+        "workshop": "Майстерні",
+        "classroom": "Аудиторії",
+        "cafe": "Кафе",
+        "foodService": "Їдальні",
+        "library": "Бібліотеки",
+        "wc": "Туалети",
+        "study": "Зони навчання",
+        "auditorium": "Авдиторія",
+        "lab": "Лабораторії",
+        "office": "Кабінети",
+        "workspace": "Робочі простори",
+        "recreation": "Відпочинок",
+        "utility": "Технічні",
+        "stairs": "Сходи",
+        "elevator": "Ліфт",
+        "entrance": "Вхід",
+        "other": "Інше"
+      }
+    },
+    "sideRail": {
+      "saved": "Збережене",
+      "history": "Історія",
+      "navigation": "Маршрут",
+      "events": "Події"
+    },
+    "tools": {
+      "saved": "Збережене",
+      "history": "Історія",
+      "navigation": "Маршрут",
+      "events": "Події",
+      "from": "Звідки",
+      "to": "Куди",
+      "fromPlaceholder": "Початкова аудиторія",
+      "toPlaceholder": "Кінцева аудиторія",
+      "swap": "Поміняти місцями",
+      "findRoute": "Прокласти маршрут",
+      "clear": "Очистити",
+      "distance": "Відстань",
+      "hops": "Кроки",
+      "floors": "Поверхи",
+      "floorShort": "Поверх {floor}",
+      "saveRoute": "Зберегти маршрут",
+      "routeSaved": "Маршрут збережено",
+      "routeAcrossFloors": "Маршрут через {count} поверхи",
+      "multiFloorHint": "Маршрут проходить через кілька поверхів — перемикайтеся між ними кнопками вище.",
+      "signIn": "Увійти",
+      "signInToSeeHistory": "Увійдіть, щоб переглянути історію",
+      "signInToSeeSaved": "Увійдіть, щоб переглянути збережене",
+      "savedRooms": "Аудиторії",
+      "savedRoutes": "Маршрути",
+      "savedRoomsEmpty": "Немає збережених аудиторій",
+      "savedRoutesEmpty": "Немає збережених маршрутів",
+      "remove": "Видалити",
+      "historySearches": "Пошуки",
+      "historyPaths": "Маршрути",
+      "historyEmpty": "Історія порожня",
+      "noResults": "Нічого не знайдено",
+      "savedComingSoonTitle": "Збережене скоро з'явиться",
+      "savedComingSoonHint": "Тут зберігатимуться ваші улюблені аудиторії."
+    },
+    "events": {
+      "title": "Події",
+      "empty": "Подій поки немає",
+      "createEvent": "Створити подію",
+      "signInToCreate": "Зареєструйтеся, щоб створювати власні події",
+      "signIn": "Увійти",
+      "back": "Назад",
+      "showOnMap": "Показати на карті",
+      "delete": "Видалити подію",
+      "deleted": "Подію видалено",
+      "created": "Подію створено",
+      "personal": "Моя",
+      "university": "Університет",
+      "upcomingEvent": "Найближча подія",
+      "untilTime": "до {time}",
+      "status": {
+        "ongoing": "Поточні",
+        "upcoming": "Майбутні",
+        "past": "Минулі"
+      },
+      "emptyStatus": {
+        "ongoing": "Немає поточних подій",
+        "upcoming": "Немає майбутніх подій",
+        "past": "Немає минулих подій"
+      },
+      "fieldTitle": "Назва",
+      "fieldTitlePlaceholder": "Назва події",
+      "fieldDescription": "Опис",
+      "fieldRoom": "Аудиторія",
+      "fieldRoomPlaceholder": "Оберіть аудиторію",
+      "fieldStart": "Початок",
+      "fieldEnd": "Завершення (необов'язково)"
+    },
+    "room": {
+      "title": "Аудиторія",
+      "loadFailed": "Не вдалося завантажити інформацію",
+      "floor": "Поверх {floor}",
+      "accessible": "Доступно",
+      "keywords": "Ключові слова",
+      "navigateHere": "Прокласти сюди",
+      "addToSaved": "Зберегти аудиторію",
+      "removeFromSaved": "Прибрати зі збереженого",
+      "roomSaved": "Аудиторію збережено"
+    },
+    "floor": {
+      "label": "Поверх {number}",
+      "switcher": "Перемикач поверхів",
+      "loading": "Завантаження плану поверху…",
+      "noFloors": "Поверхи відсутні",
+      "loadFailed": "Не вдалося завантажити план поверху"
+    },
+    "zoom": {
+      "in": "Збільшити",
+      "out": "Зменшити",
+      "reset": "Скинути карту до початкового вигляду"
+    },
+    "building": {
+      "switch": "Обрати будівлю",
+      "loading": "Завантаження будівлі…",
+      "loadFailed": "Не вдалося завантажити будівлю",
+      "notFound": "Будівля \"{code}\" не знайдена",
+      "noneAvailable": "Жодної будівлі ще не завантажено",
+      "noneAvailableHint": "Адміністратор має додати план будівлі. Поки можна ознайомитися з інтерфейсом — пошук, категорії та налаштування доступні."
+    }
+  },
+  "auth": {
+    "dialog": {
+      "title": "Вхід / Реєстрація",
+      "signInTab": "Вхід",
+      "registerTab": "Реєстрація"
+    },
+    "signIn": {
+      "title": "Увійти у Unimap",
+      "subtitle": "Введіть пошту та пароль, щоб продовжити.",
+      "submit": "Увійти",
+      "submitting": "Входимо…",
+      "switchToRegister": "Немає акаунта? Зареєструйтеся",
+      "success": "Ви успішно увійшли"
+    },
+    "register": {
+      "title": "Створити акаунт",
+      "subtitle": "Ми надішлемо лист для підтвердження пошти.",
+      "submit": "Зареєструватися",
+      "submitting": "Створюємо…",
+      "switchToSignIn": "Уже маєте акаунт? Увійдіть",
+      "success": "Ми надіслали лист для підтвердження пошти"
+    },
+    "fields": {
+      "email": "Електронна пошта",
+      "emailPlaceholder": "you@example.com",
+      "password": "Пароль",
+      "passwordPlaceholder": "Мінімум 8 символів",
+      "passwordConfirm": "Підтвердіть пароль"
+    },
+    "validation": {
+      "emailRequired": "Введіть пошту",
+      "emailInvalid": "Невірний формат пошти",
+      "passwordRequired": "Введіть пароль",
+      "passwordMin": "Пароль має містити щонайменше 8 символів",
+      "passwordMismatch": "Паролі не співпадають"
+    },
+    "errors": {
+      "invalidCredentials": "Невірна пошта або пароль",
+      "emailTaken": "Цей email уже використовується",
+      "emailNotVerified": "Підтвердіть пошту, щоб увійти",
+      "rateLimited": "Забагато спроб, спробуйте пізніше",
+      "generic": "Не вдалося завершити операцію"
+    },
+    "menu": {
+      "guest": "Гість",
+      "user": "Користувач",
+      "admin": "Адміністратор",
+      "signIn": "Увійти",
+      "register": "Реєстрація",
+      "signOut": "Вийти",
+      "myAccount": "Мій акаунт",
+      "saved": "Збережене",
+      "history": "Історія",
+      "language": "Мова",
+      "theme": "Тема",
+      "themeLight": "Світла",
+      "themeDark": "Темна",
+      "themeSystem": "Системна",
+      "languageUk": "Українська",
+      "languageEn": "English"
+    },
+    "verifiedToast": "Пошту підтверджено. Вітаємо!"
+  },
+  "errors": {
+    "boundary": {
+      "title": "Сталася помилка",
+      "description": "Спробуйте оновити сторінку. Якщо проблема не зникне — повідомте нас.",
+      "retry": "Спробувати знову"
+    }
+  }
+}
